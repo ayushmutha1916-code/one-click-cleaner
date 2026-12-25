@@ -1,0 +1,5 @@
+# Built, personal or generated: not part of the source
+*.exe
+build/
+log.txt
+CLAUDE.md
