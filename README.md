@@ -1,20 +1,26 @@
 # One-Click Cleaner
 
-A small Windows app. Open it and it clears leftover files, then tells you how much space came back.
-There is nothing to set up.
+**Laptop ki storage full? Open this once and it clears the leftover files, then tells you how much space came back.**
+Free. For Windows 10 and 11 laptops, not phones. Nothing to set up.
 
 ![The app after checking a laptop](screenshot.png)
 
-On the laptop it was made for, the first two runs freed 14.3 GB and 7.2 GB. Most of that was old
-downloads kept by coding tools and saved web pages. Yours may free much less.
+On the laptop it was made for, two runs freed 14.3 GB and 7.2 GB. Yours may free much less.
 
 ## Get it
 
-1. Open [Releases](../../releases/latest) and download `OneClickCleaner.exe`.
-2. Open it. **It starts cleaning straight away.**
+1. On your laptop, open [the download page](../../releases/latest) and click `OneClickCleaner.exe`.
+2. Open the file. **It starts cleaning straight away.**
 
-Windows may say it does not recognise the app, because the file is not signed. If you would rather not
-trust a file from a stranger, build it yourself from this code (see below). It takes one command.
+## Read this first
+
+- **Deleting is permanent.** Cleared files do not go to the Recycle Bin.
+- **It never looks in** your Documents, Pictures, Desktop or Downloads folders. Passwords and browsing history stay.
+- **Windows may show a warning**, because it does not recognise the app yet. If you do not trust a file from a stranger, do not run it. All the code is open on this page.
+
+---
+
+# For the curious
 
 **Want to look first?** This only shows what it would clear and deletes nothing:
 
@@ -43,7 +49,6 @@ If Chrome or Edge is running in the background with no window, the app asks it t
 
 ## Good to know
 
-- **Deleting is permanent.** Cleared files do not go to the Recycle Bin.
 - Some of it comes back as you browse. That is normal.
 - It needs Windows 10 or 11. It does not ask for administrator rights and does not use the internet.
 - It writes a `log.txt` next to itself, listing what each run cleared.
