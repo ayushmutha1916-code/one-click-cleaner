@@ -3,9 +3,11 @@
 **Laptop ki storage full? Open this once and it clears the leftover files, then tells you how much space came back.**
 Free. For Windows 10 and 11 laptops, not phones. Nothing to set up.
 
-![The app after checking a laptop](screenshot.png)
+![The app after cleaning a laptop: 14.3 GB freed](screenshot.png)
 
-On the laptop it was made for, two runs freed 14.3 GB and 7.2 GB. Yours may free much less.
+*Replay of the first run on 24 December. Yours may free much less.*
+
+On the laptop it was made for, two runs freed 14.3 GB and 7.2 GB.
 
 ## Get it
 
